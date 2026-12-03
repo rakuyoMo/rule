@@ -44,6 +44,7 @@ RULE-SET,https://raw.githubusercontent.com/rakuyoMo/rule/main/Base/Unbreak.list,
 RULE-SET,https://raw.githubusercontent.com/rakuyoMo/rule/main/Proxy/AI/OpenAI.list,AI
 RULE-SET,https://raw.githubusercontent.com/rakuyoMo/rule/main/Proxy/Streaming/Netflix.list,Netflix
 RULE-SET,https://raw.githubusercontent.com/rakuyoMo/rule/main/China/Media/Bilibili.list,Bilibili
+RULE-SET,https://raw.githubusercontent.com/rakuyoMo/rule/main/China/Services/UURemote.list,DIRECT
 
 RULE-SET,https://raw.githubusercontent.com/rakuyoMo/rule/main/China/Network/ChinaNetwork.list,DIRECT
 FINAL,Proxy

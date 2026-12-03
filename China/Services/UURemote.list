@@ -1,0 +1,50 @@
+# 名称：网易 UU 远程
+# 用途：匹配 UU 远程官网、远控服务、下载资源和客户端进程。
+# 建议策略：DIRECT。
+
+# 分组：官网、客户端页面与客服入口
+DOMAIN,gameviewer.qiyukf.com
+DOMAIN,gv.163.com
+DOMAIN,uuyc.163.com
+DOMAIN,uuyc-aide-customer.webapp.163.com
+DOMAIN,uuyc.webapp.163.com
+DOMAIN,yc.uu.163.com
+
+# 分组：远控服务接口
+DOMAIN,api-dcdn.nrd.nie.163.com
+DOMAIN,api-enterprise.gameviewer.com
+DOMAIN,api-event.nrd.nie.163.com
+DOMAIN,api-ipv4.nrd.nie.163.com
+DOMAIN,api.nrd.nie.163.com
+
+# 分组：客户端下载与官网资源
+DOMAIN,a56.gdl.netease.com
+DOMAIN,gv.res.netease.com
+DOMAIN,uuyc-res.fp.ps.netease.com
+DOMAIN,uuyc.res.netease.com
+
+# 分组：macOS 客户端、后台服务与命令行工具
+PROCESS-NAME,UURemote
+PROCESS-NAME,UURemoteDaemon
+PROCESS-NAME,UURemoteHelper
+PROCESS-NAME,UURemoteServer
+PROCESS-NAME,UURemoteService
+PROCESS-NAME,UURemoteUpdater
+PROCESS-NAME,uuyc-cli
+
+# 分组：Windows 客户端与后台服务，沿用 GameViewer 可执行文件名
+PROCESS-NAME,GameViewer.exe
+PROCESS-NAME,GameViewerHealthd.exe
+PROCESS-NAME,GameViewerLauncher.exe
+PROCESS-NAME,GameViewerServer.exe
+PROCESS-NAME,GameViewerService.exe
+
+# 分组：Linux 客户端与后台服务，命令行工具同为 uuyc-cli
+PROCESS-NAME,uuyc
+PROCESS-NAME,uuyc_healthd
+PROCESS-NAME,uuyc_server
+PROCESS-NAME,uuyc_service
+PROCESS-NAME,uuyc_webview_host
+
+# 分组：Android 应用包名，供支持按包名匹配的客户端使用
+PROCESS-NAME,com.netease.uuremote

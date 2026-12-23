@@ -1,5 +1,5 @@
 # 名称：OpenAI
-# 用途：匹配 OpenAI 及其认证、存储、实时通信与观测依赖。
+# 用途：匹配 Codex 桌面端与 CLI、OpenAI 服务及其认证、存储、实时通信与观测依赖。
 # 建议策略：自定义 AI 专用策略组。
 
 # 分组：OpenAI 精确服务域名
@@ -47,3 +47,18 @@ DOMAIN-SUFFIX,stripe.com
 # 分组：OpenAI IPv4 地址
 IP-CIDR,24.199.123.28/32,no-resolve
 IP-CIDR,64.23.132.171/32,no-resolve
+
+# 分组：macOS 上的 Codex 桌面端与 CLI 主进程
+PROCESS-NAME,Codex
+PROCESS-NAME,codex
+
+# 分组：macOS 上的 Codex 辅助进程
+# 部分版本省略了进程名中的 Helper，保留两种命名。
+PROCESS-NAME,Codex (Alerts)
+PROCESS-NAME,Codex (GPU)
+PROCESS-NAME,Codex (Renderer)
+PROCESS-NAME,Codex (Service)
+PROCESS-NAME,Codex Helper
+PROCESS-NAME,Codex Helper (GPU)
+PROCESS-NAME,Codex Helper (Plugin)
+PROCESS-NAME,Codex Helper (Renderer)

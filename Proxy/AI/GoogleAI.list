@@ -1,5 +1,5 @@
 # 名称：Google AI
-# 用途：匹配 Gemini、Google AI 开发者服务及 Antigravity。
+# 用途：匹配 Gemini、Google AI 开发者服务及 Antigravity 桌面端与 CLI。
 # 建议策略：自定义 AI 专用策略组。
 
 # 分组：Gemini 网页与 API
@@ -10,3 +10,13 @@ DOMAIN-SUFFIX,gemini.googleapis.com
 DOMAIN-SUFFIX,ai.google
 DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,antigravity.google
+
+# 分组：macOS 上的 Antigravity 桌面端与 CLI 主进程
+PROCESS-NAME,Antigravity
+PROCESS-NAME,agy
+
+# 分组：macOS 上的 Antigravity 辅助进程
+PROCESS-NAME,Antigravity Helper
+PROCESS-NAME,Antigravity Helper (GPU)
+PROCESS-NAME,Antigravity Helper (Plugin)
+PROCESS-NAME,Antigravity Helper (Renderer)

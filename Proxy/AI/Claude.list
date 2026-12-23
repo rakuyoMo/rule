@@ -22,8 +22,10 @@ IP-CIDR,160.79.104.0/21,no-resolve
 IP-CIDR6,2607:6bc0::/32,no-resolve
 IP-ASN,399358,no-resolve
 
-# 分组：其他 claude 会使用的域名
+# 分组：Claude Code 遥测与错误报告
+DOMAIN,browser-intake-us5-datadoghq.com
 DOMAIN,datadoghq.com
+DOMAIN,http-intake.logs.us5.datadoghq.com
 
 # 分组：macOS 桌面客户端进程
 # Electron 辅助进程也可能发起网络请求；含空格或括号的进程名无需加引号。

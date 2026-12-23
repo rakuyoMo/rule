@@ -29,9 +29,11 @@ DOMAIN-SUFFIX,client-api.arkoselabs.com
 DOMAIN-SUFFIX,events.statsigapi.net
 DOMAIN-SUFFIX,featuregates.org
 DOMAIN-SUFFIX,launchdarkly.com
+DOMAIN-SUFFIX,oaistatsig.com
 DOMAIN-SUFFIX,segment.io
 
 # 分组：实时通信、客服与观测依赖
+DOMAIN,rum.browser-intake-datadoghq.com
 DOMAIN-SUFFIX,chatgpt.livekit.cloud
 DOMAIN-SUFFIX,host.livekit.cloud
 DOMAIN-SUFFIX,intercom.io

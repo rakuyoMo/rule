@@ -2,14 +2,27 @@
 # 用途：匹配 Gemini、Google AI 开发者服务及 Antigravity 桌面端与 CLI。
 # 建议策略：自定义 AI 专用策略组。
 
-# 分组：Gemini 网页与 API
+# 分组：Gemini、AI Studio 与 API
+# 本规则集应先于通用 Google 规则集匹配，让 AI 服务与更新使用专用策略。
+DOMAIN,aistudio.google.com
 DOMAIN,gemini.google.com
+DOMAIN,generativelanguage.googleapis.com
 DOMAIN-SUFFIX,gemini.googleapis.com
 
 # 分组：Google AI 开发者服务
 DOMAIN-SUFFIX,ai.google
 DOMAIN-SUFFIX,ai.google.dev
+
+# 分组：Antigravity 网页与编程服务
+DOMAIN,aicode.googleapis.com
+DOMAIN,antigravity.google.com
+DOMAIN,cloudcode-pa.googleapis.com
+DOMAIN,daily-cloudcode-pa.googleapis.com
 DOMAIN-SUFFIX,antigravity.google
+
+# 分组：Antigravity 桌面端与 CLI 更新检查
+DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
+DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app
 
 # 分组：macOS 上的 Antigravity 桌面端与 CLI 主进程
 PROCESS-NAME,Antigravity
